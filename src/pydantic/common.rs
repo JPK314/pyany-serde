@@ -1,6 +1,6 @@
 use pyo3::prelude::*;
 
-#[pyclass(skip_from_py_object)]
+#[pyclass]
 #[derive(Debug, Clone)]
 pub struct ValidationContext {
     pub prompt_for_unpickle: bool,
