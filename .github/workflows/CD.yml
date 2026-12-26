@@ -42,7 +42,7 @@ jobs:
             target: s390x
           - runner: ubuntu-latest
             target: ppc64le
-          - runner: macos-14
+          - runner: macos-26
             target: aarch64
           - runner: windows-latest
             target: x64
