@@ -26,9 +26,9 @@ hex = "0.4.3"
 itertools = "0.15.0"
 num-derive = "0.4.2"
 num-traits = "0.2.19"
-numpy = "0.29.0"
+numpy = "0.30.0"
 paste = { package = "pastey", version = "0.2.3" }
-pyo3 = { version = "0.29.0", features = ["py-clone", "multiple-pymethods"] }
+pyo3 = { version = "0.30.1", features = ["py-clone", "multiple-pymethods"] }
 raw_sync = "0.1.5"
 shared_memory = "0.12.4"
 strum = "0.28.0"
